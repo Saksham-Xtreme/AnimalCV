@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Project artifacts (large/generated)
+# Keep images/reports generated locally out of git
+outputs/
+models/
+notebooks/
+data/
+
